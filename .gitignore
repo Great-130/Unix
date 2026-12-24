@@ -1,0 +1,9 @@
+# 编译产物
+server
+*.o
+core
+
+# 调试与编辑器临时文件
+*.swp
+*~
+.DS_Store
